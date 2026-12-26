@@ -4,6 +4,7 @@ import { fileURLToPath, URL } from 'node:url';
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => {
+  base:'/Realtime-collaborative-whiteboard/';
   const env = loadEnv(mode, process.cwd(), '');
   const supabaseUrl = (env.VITE_SUPABASE_URL || env.SUPABASE_URL || '').replace(/\/$/, '');
   return {
